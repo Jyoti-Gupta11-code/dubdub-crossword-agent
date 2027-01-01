@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##TIGER##",
+    "####I####",
+    "###BLITZ#",
+    "####L#U#U",
+    "#####IRAN",
+    "######K#E",
+    "##DELHI#S",
+    "######Y#C",
+    "#GOOGLE#O"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "TIGER",
+      "clue": "Big cat whose 166 deaths in 2026 were logged by NTCA",
+      "topic": "other",
+      "source": {
+        "title": "NTCA logs 166 tiger deaths in 2026, highest in MP",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "Surname of Shubman, India's ODI No.1 batter",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill will remain ODI No.1 for a while",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "BLITZ",
+      "clue": "Fast chess format of the world title won in Istanbul",
+      "topic": "sports",
+      "source": {
+        "title": "World Blitz chess title won in Istanbul",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "TURKIYE",
+      "clue": "Country where a bus crash killed at least 23 people",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bus crash in Turkiye kills at least 23",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "UNESCO",
+      "clue": "UN cultural body the US completed withdrawing from",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US completes withdrawal from UNESCO",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "IRAN",
+      "clue": "Country possible US strikes on which spiked oil prices",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oil prices spike after reports Trump considering strikes on Iran",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "DELHI",
+      "clue": "Capital under dense fog and cold wave disrupting flights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dense fog and cold wave in Delhi and North India",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "GOOGLE",
+      "clue": "Company working with the FBI after Gemini code theft",
+      "topic": "other",
+      "source": {
+        "title": "Google confirms Gemini AI code theft, working with FBI",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "3A",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "8A",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "8A",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "TURKIYE"
+        },
+        {
+          "word": "5D",
+          "guess": "UNESCO"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

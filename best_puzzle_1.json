@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#####GILL",
+    "###I#O###",
+    "###S#O###",
+    "B##TIGER#",
+    "L##A#L#U#",
+    "IRAN#E#S#",
+    "T##B###S#",
+    "Z##U###I#",
+    "#DELHI#A#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Surname of Shubman, India's ODI No.1 batter",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill will remain ODI No.1 for a while",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "GOOGLE",
+      "clue": "Company working with the FBI after Gemini code theft",
+      "topic": "other",
+      "source": {
+        "title": "Google confirms Gemini AI code theft, working with FBI",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "ISTANBUL",
+      "clue": "Turkish city hosting the World Blitz chess title",
+      "topic": "sports",
+      "source": {
+        "title": "World Blitz title decided in Istanbul",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "BLITZ",
+      "clue": "Fast chess format of the world title won in Istanbul",
+      "topic": "sports",
+      "source": {
+        "title": "World Blitz chess title won in Istanbul",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "TIGER",
+      "clue": "Big cat whose 166 deaths in 2026 were logged by NTCA",
+      "topic": "other",
+      "source": {
+        "title": "NTCA logs 166 tiger deaths in 2026, highest in MP",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "RUSSIA",
+      "clue": "Country that began a New Year truce with Ukraine",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia-Ukraine New Year truce begins",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "IRAN",
+      "clue": "Country possible US strikes on which spiked oil prices",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oil prices spike after reports Trump considering strikes on Iran",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "DELHI",
+      "clue": "Capital under dense fog and cold wave disrupting flights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dense fog and cold wave in Delhi and North India",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "3D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "5D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "5D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
