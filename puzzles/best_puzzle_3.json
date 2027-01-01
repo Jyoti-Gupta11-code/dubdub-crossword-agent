@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#B#######",
+    "#LADAKH##",
+    "#I######F",
+    "#TRUCE##A",
+    "#Z#N##N#R",
+    "##DELHI#M",
+    "###S##P#E",
+    "###C##A#R",
+    "##HOUTHIS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BLITZ",
+      "clue": "Fast chess format of the world title won in Istanbul",
+      "topic": "sports",
+      "source": {
+        "title": "World Blitz chess title won in Istanbul",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "LADAKH",
+      "clue": "Cold region, alongside Kashmir, under heavy snowfall",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Heavy snowfall continues in Kashmir and Ladakh",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "FARMERS",
+      "clue": "Tamil Nadu agricultural workers given a 12-month loan moratorium",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tamil Nadu farmers get 12-month loan repayment moratorium",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "TRUCE",
+      "clue": "48-hour pause in fighting brokered between Russia and Ukraine",
+      "topic": "current_affairs",
+      "source": {
+        "title": "48-hour US-brokered ceasefire between Russia and Ukraine",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "UNESCO",
+      "clue": "UN cultural body the US completed withdrawing from",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US completes withdrawal from UNESCO",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "NIPAH",
+      "clue": "Virus outbreak contained in Telangana after seven cases",
+      "topic": "other",
+      "source": {
+        "title": "Telangana Nipah outbreak contained after seven cases",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "DELHI",
+      "clue": "Capital under dense fog and cold wave disrupting flights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dense fog and cold wave in Delhi and North India",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "HOUTHIS",
+      "clue": "Yemen-linked group claiming attacks on Saudi sites",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Houthis claim attacks on Saudi sites",
+        "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "3D",
+          "guess": "FARMERS"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FARMERS"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "3D",
+          "guess": "FARMERS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "TRUCE"
+        },
+        {
+          "word": "5D",
+          "guess": "UNESCO"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "8A",
+          "guess": "HOUTHIS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

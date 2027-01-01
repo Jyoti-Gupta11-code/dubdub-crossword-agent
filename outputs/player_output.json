@@ -1,0 +1,659 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "accuracy": "4/15",
+      "by_difficulty": {
+        "easy": "1/5",
+        "medium": "2/5",
+        "hard": "1/5"
+      },
+      "rows": [
+        {
+          "number": 1,
+          "difficulty": "medium",
+          "clue": "Format in the news",
+          "answer": "BLITZ",
+          "player_guess": "BLITZ",
+          "correct": true
+        },
+        {
+          "number": 2,
+          "difficulty": "hard",
+          "clue": "Person in the news",
+          "answer": "SHARMA",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 3,
+          "difficulty": "easy",
+          "clue": "Country in the news",
+          "answer": "RUSSIA",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 4,
+          "difficulty": "hard",
+          "clue": "Place in the news",
+          "answer": "HORMUZ",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 5,
+          "difficulty": "easy",
+          "clue": "Country in the news",
+          "answer": "UKRAINE",
+          "player_guess": "TURKIYE",
+          "correct": false
+        },
+        {
+          "number": 6,
+          "difficulty": "medium",
+          "clue": "Product in the news",
+          "answer": "GEMINI",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 7,
+          "difficulty": "medium",
+          "clue": "Region in the news",
+          "answer": "LADAKH",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 8,
+          "difficulty": "hard",
+          "clue": "Player in the news",
+          "answer": "KISHAN",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 9,
+          "difficulty": "hard",
+          "clue": "Animal in the news",
+          "answer": "TIGER",
+          "player_guess": "VIRUS",
+          "correct": false
+        },
+        {
+          "number": 10,
+          "difficulty": "medium",
+          "clue": "City in the news",
+          "answer": "MADURAI",
+          "player_guess": "MADURAI",
+          "correct": true
+        },
+        {
+          "number": 11,
+          "difficulty": "medium",
+          "clue": "Place in the news",
+          "answer": "TAIWAN",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 12,
+          "difficulty": "easy",
+          "clue": "Region in the news",
+          "answer": "KASHMIR",
+          "player_guess": "VACCINE",
+          "correct": false
+        },
+        {
+          "number": 13,
+          "difficulty": "easy",
+          "clue": "Place in the news",
+          "answer": "PRISON",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 14,
+          "difficulty": "easy",
+          "clue": "Company in the news",
+          "answer": "GOOGLE",
+          "player_guess": "GOOGLE",
+          "correct": true
+        },
+        {
+          "number": 15,
+          "difficulty": "hard",
+          "clue": "Organisation in the news",
+          "answer": "UNESCO",
+          "player_guess": "UNESCO",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "accuracy": "3/15",
+      "by_difficulty": {
+        "easy": "1/5",
+        "medium": "1/5",
+        "hard": "1/5"
+      },
+      "rows": [
+        {
+          "number": 1,
+          "difficulty": "medium",
+          "clue": "[India, Dec 31] Region in the news",
+          "answer": "LADAKH",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 2,
+          "difficulty": "easy",
+          "clue": "[Technology, Dec 31] Company in the news",
+          "answer": "GOOGLE",
+          "player_guess": "GOOGLE",
+          "correct": true
+        },
+        {
+          "number": 3,
+          "difficulty": "medium",
+          "clue": "[World, Dec 31] Place in the news",
+          "answer": "TAIWAN",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 4,
+          "difficulty": "hard",
+          "clue": "[Health, Dec 31] Disease in the news",
+          "answer": "NIPAH",
+          "player_guess": "VIRUS",
+          "correct": false
+        },
+        {
+          "number": 5,
+          "difficulty": "easy",
+          "clue": "[India, Dec 31] People in the news",
+          "answer": "FARMERS",
+          "player_guess": "MONSOON",
+          "correct": false
+        },
+        {
+          "number": 6,
+          "difficulty": "easy",
+          "clue": "[India, Dec 31] City in the news",
+          "answer": "DELHI",
+          "player_guess": "RUPEE",
+          "correct": false
+        },
+        {
+          "number": 7,
+          "difficulty": "hard",
+          "clue": "[Politics, Dec 31] Person in the news",
+          "answer": "SHARMA",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 8,
+          "difficulty": "medium",
+          "clue": "[Technology, Dec 31] Product in the news",
+          "answer": "GEMINI",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 9,
+          "difficulty": "medium",
+          "clue": "[World, Dec 31] Country in the news",
+          "answer": "TURKIYE",
+          "player_guess": "TURKIYE",
+          "correct": true
+        },
+        {
+          "number": 10,
+          "difficulty": "medium",
+          "clue": "[World, Dec 31] Agreement in the news",
+          "answer": "TRUCE",
+          "player_guess": "VIRUS",
+          "correct": false
+        },
+        {
+          "number": 11,
+          "difficulty": "hard",
+          "clue": "[World, Dec 31] Place in the news",
+          "answer": "HORMUZ",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 12,
+          "difficulty": "hard",
+          "clue": "[World, Dec 31] Organisation in the news",
+          "answer": "UNESCO",
+          "player_guess": "UNESCO",
+          "correct": true
+        },
+        {
+          "number": 13,
+          "difficulty": "easy",
+          "clue": "[India, Dec 31] Place in the news",
+          "answer": "PRISON",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 14,
+          "difficulty": "easy",
+          "clue": "[World, Dec 31] Country in the news",
+          "answer": "RUSSIA",
+          "player_guess": "UNESCO",
+          "correct": false
+        },
+        {
+          "number": 15,
+          "difficulty": "hard",
+          "clue": "[Sport, Dec 31] Player in the news",
+          "answer": "KISHAN",
+          "player_guess": "UNESCO",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "accuracy": "15/15",
+      "by_difficulty": {
+        "easy": "5/5",
+        "medium": "5/5",
+        "hard": "5/5"
+      },
+      "rows": [
+        {
+          "number": 1,
+          "difficulty": "easy",
+          "clue": "Company working with the FBI after Gemini code theft",
+          "answer": "GOOGLE",
+          "player_guess": "GOOGLE",
+          "correct": true
+        },
+        {
+          "number": 2,
+          "difficulty": "medium",
+          "clue": "Cold region, alongside Kashmir, under heavy snowfall",
+          "answer": "LADAKH",
+          "player_guess": "LADAKH",
+          "correct": true
+        },
+        {
+          "number": 3,
+          "difficulty": "easy",
+          "clue": "Region hit by heavy snow and the Gurez avalanche",
+          "answer": "KASHMIR",
+          "player_guess": "KASHMIR",
+          "correct": true
+        },
+        {
+          "number": 4,
+          "difficulty": "easy",
+          "clue": "Country that began a New Year truce with Ukraine",
+          "answer": "RUSSIA",
+          "player_guess": "RUSSIA",
+          "correct": true
+        },
+        {
+          "number": 5,
+          "difficulty": "medium",
+          "clue": "Island Trump referred to as part of China in a chip-bill post",
+          "answer": "TAIWAN",
+          "player_guess": "TAIWAN",
+          "correct": true
+        },
+        {
+          "number": 6,
+          "difficulty": "hard",
+          "clue": "Surname of former Supreme Court judge chairing the Delimitation Commission",
+          "answer": "SHARMA",
+          "player_guess": "SHARMA",
+          "correct": true
+        },
+        {
+          "number": 7,
+          "difficulty": "hard",
+          "clue": "UN cultural body the US completed withdrawing from",
+          "answer": "UNESCO",
+          "player_guess": "UNESCO",
+          "correct": true
+        },
+        {
+          "number": 8,
+          "difficulty": "medium",
+          "clue": "48-hour pause in fighting brokered between Russia and Ukraine",
+          "answer": "TRUCE",
+          "player_guess": "TRUCE",
+          "correct": true
+        },
+        {
+          "number": 9,
+          "difficulty": "hard",
+          "clue": "Yemen-linked group claiming attacks on Saudi sites",
+          "answer": "HOUTHIS",
+          "player_guess": "HOUTHIS",
+          "correct": true
+        },
+        {
+          "number": 10,
+          "difficulty": "hard",
+          "clue": "Strait where four tankers caught fire after hitting mines",
+          "answer": "HORMUZ",
+          "player_guess": "HORMUZ",
+          "correct": true
+        },
+        {
+          "number": 11,
+          "difficulty": "medium",
+          "clue": "Google AI whose code hackers reportedly stole over Christmas",
+          "answer": "GEMINI",
+          "player_guess": "GEMINI",
+          "correct": true
+        },
+        {
+          "number": 12,
+          "difficulty": "hard",
+          "clue": "Surname of Ishan, top T20I run-scorer of 2026",
+          "answer": "KISHAN",
+          "player_guess": "KISHAN",
+          "correct": true
+        },
+        {
+          "number": 13,
+          "difficulty": "medium",
+          "clue": "Tamil Nadu city whose Central Prison saw fresh riots and police firing",
+          "answer": "MADURAI",
+          "player_guess": "MADURAI",
+          "correct": true
+        },
+        {
+          "number": 14,
+          "difficulty": "easy",
+          "clue": "Madurai Central facility where riots injured inmates",
+          "answer": "PRISON",
+          "player_guess": "PRISON",
+          "correct": true
+        },
+        {
+          "number": 15,
+          "difficulty": "easy",
+          "clue": "Capital under dense fog and cold wave disrupting flights",
+          "answer": "DELHI",
+          "player_guess": "DELHI",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "accuracy": "15/15",
+      "by_difficulty": {
+        "easy": "5/5",
+        "medium": "5/5",
+        "hard": "5/5"
+      },
+      "rows": [
+        {
+          "number": 1,
+          "difficulty": "easy",
+          "clue": "[Technology] Company working with the FBI after Gemini code theft (6)",
+          "answer": "GOOGLE",
+          "player_guess": "GOOGLE",
+          "correct": true
+        },
+        {
+          "number": 2,
+          "difficulty": "medium",
+          "clue": "[India] Cold region, alongside Kashmir, under heavy snowfall (6)",
+          "answer": "LADAKH",
+          "player_guess": "LADAKH",
+          "correct": true
+        },
+        {
+          "number": 3,
+          "difficulty": "easy",
+          "clue": "[India] Region hit by heavy snow and the Gurez avalanche (7)",
+          "answer": "KASHMIR",
+          "player_guess": "KASHMIR",
+          "correct": true
+        },
+        {
+          "number": 4,
+          "difficulty": "easy",
+          "clue": "[World] Country that began a New Year truce with Ukraine (6)",
+          "answer": "RUSSIA",
+          "player_guess": "RUSSIA",
+          "correct": true
+        },
+        {
+          "number": 5,
+          "difficulty": "medium",
+          "clue": "[World] Island Trump referred to as part of China in a chip-bill post (6)",
+          "answer": "TAIWAN",
+          "player_guess": "TAIWAN",
+          "correct": true
+        },
+        {
+          "number": 6,
+          "difficulty": "hard",
+          "clue": "[Politics] Surname of former Supreme Court judge chairing the Delimitation Commission (6)",
+          "answer": "SHARMA",
+          "player_guess": "SHARMA",
+          "correct": true
+        },
+        {
+          "number": 7,
+          "difficulty": "hard",
+          "clue": "[World] UN cultural body the US completed withdrawing from (6)",
+          "answer": "UNESCO",
+          "player_guess": "UNESCO",
+          "correct": true
+        },
+        {
+          "number": 8,
+          "difficulty": "medium",
+          "clue": "[World] 48-hour pause in fighting brokered between Russia and Ukraine (5)",
+          "answer": "TRUCE",
+          "player_guess": "TRUCE",
+          "correct": true
+        },
+        {
+          "number": 9,
+          "difficulty": "hard",
+          "clue": "[World] Yemen-linked group claiming attacks on Saudi sites (7)",
+          "answer": "HOUTHIS",
+          "player_guess": "HOUTHIS",
+          "correct": true
+        },
+        {
+          "number": 10,
+          "difficulty": "hard",
+          "clue": "[World] Strait where four tankers caught fire after hitting mines (6)",
+          "answer": "HORMUZ",
+          "player_guess": "HORMUZ",
+          "correct": true
+        },
+        {
+          "number": 11,
+          "difficulty": "medium",
+          "clue": "[Technology] Google AI whose code hackers reportedly stole over Christmas (6)",
+          "answer": "GEMINI",
+          "player_guess": "GEMINI",
+          "correct": true
+        },
+        {
+          "number": 12,
+          "difficulty": "hard",
+          "clue": "[Sport] Surname of Ishan, top T20I run-scorer of 2026 (6)",
+          "answer": "KISHAN",
+          "player_guess": "KISHAN",
+          "correct": true
+        },
+        {
+          "number": 13,
+          "difficulty": "medium",
+          "clue": "[India] Tamil Nadu city whose Central Prison saw fresh riots and police firing (7)",
+          "answer": "MADURAI",
+          "player_guess": "MADURAI",
+          "correct": true
+        },
+        {
+          "number": 14,
+          "difficulty": "easy",
+          "clue": "[India] Madurai Central facility where riots injured inmates (6)",
+          "answer": "PRISON",
+          "player_guess": "PRISON",
+          "correct": true
+        },
+        {
+          "number": 15,
+          "difficulty": "easy",
+          "clue": "[India] Capital under dense fog and cold wave disrupting flights (5)",
+          "answer": "DELHI",
+          "player_guess": "DELHI",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "accuracy": "15/15",
+      "by_difficulty": {
+        "easy": "5/5",
+        "medium": "5/5",
+        "hard": "5/5"
+      },
+      "rows": [
+        {
+          "number": 1,
+          "difficulty": "easy",
+          "clue": "[India, Dec 31 2026] Capital under dense fog and cold wave disrupting flights (5)",
+          "answer": "DELHI",
+          "player_guess": "DELHI",
+          "correct": true
+        },
+        {
+          "number": 2,
+          "difficulty": "hard",
+          "clue": "[World, Dec 31 2026] UN cultural body the US completed withdrawing from (6)",
+          "answer": "UNESCO",
+          "player_guess": "UNESCO",
+          "correct": true
+        },
+        {
+          "number": 3,
+          "difficulty": "easy",
+          "clue": "[India, Dec 31 2026] Madurai Central facility where riots injured inmates (6)",
+          "answer": "PRISON",
+          "player_guess": "PRISON",
+          "correct": true
+        },
+        {
+          "number": 4,
+          "difficulty": "medium",
+          "clue": "[Technology, Dec 31 2026] Google AI whose code hackers reportedly stole over Christmas (6)",
+          "answer": "GEMINI",
+          "player_guess": "GEMINI",
+          "correct": true
+        },
+        {
+          "number": 5,
+          "difficulty": "medium",
+          "clue": "[World, Dec 31 2026] Island Trump referred to as part of China in a chip-bill post (6)",
+          "answer": "TAIWAN",
+          "player_guess": "TAIWAN",
+          "correct": true
+        },
+        {
+          "number": 6,
+          "difficulty": "hard",
+          "clue": "[Politics, Dec 31 2026] Surname of former Supreme Court judge chairing the Delimitation Commission (6)",
+          "answer": "SHARMA",
+          "player_guess": "SHARMA",
+          "correct": true
+        },
+        {
+          "number": 7,
+          "difficulty": "hard",
+          "clue": "[Energy, Dec 31 2026] Green fuel at centre of the Rs 1,206-crore SAHAS scheme (8)",
+          "answer": "HYDROGEN",
+          "player_guess": "HYDROGEN",
+          "correct": true
+        },
+        {
+          "number": 8,
+          "difficulty": "easy",
+          "clue": "[World, Dec 31 2026] Country that began a New Year truce with Ukraine (6)",
+          "answer": "RUSSIA",
+          "player_guess": "RUSSIA",
+          "correct": true
+        },
+        {
+          "number": 9,
+          "difficulty": "easy",
+          "clue": "[Politics, Dec 31 2026] Party whose donations were far lower than BJP's in 2025-26 (8)",
+          "answer": "CONGRESS",
+          "player_guess": "CONGRESS",
+          "correct": true
+        },
+        {
+          "number": 10,
+          "difficulty": "medium",
+          "clue": "[World, Dec 31 2026] Country possible US strikes on which spiked oil prices (4)",
+          "answer": "IRAN",
+          "player_guess": "IRAN",
+          "correct": true
+        },
+        {
+          "number": 11,
+          "difficulty": "medium",
+          "clue": "[World, Dec 31 2026] Country whose Havana naval shipyard strikes the US notified Congress about (4)",
+          "answer": "CUBA",
+          "player_guess": "CUBA",
+          "correct": true
+        },
+        {
+          "number": 12,
+          "difficulty": "hard",
+          "clue": "[Sport, Dec 31 2026] Surname of Shubman, India's ODI No.1 batter (4)",
+          "answer": "GILL",
+          "player_guess": "GILL",
+          "correct": true
+        },
+        {
+          "number": 13,
+          "difficulty": "easy",
+          "clue": "[Technology, Dec 31 2026] Company working with the FBI after Gemini code theft (6)",
+          "answer": "GOOGLE",
+          "player_guess": "GOOGLE",
+          "correct": true
+        },
+        {
+          "number": 14,
+          "difficulty": "medium",
+          "clue": "[Sport, Dec 31 2026] Turkish city hosting the World Blitz chess title (8)",
+          "answer": "ISTANBUL",
+          "player_guess": "ISTANBUL",
+          "correct": true
+        },
+        {
+          "number": 15,
+          "difficulty": "hard",
+          "clue": "[World, Dec 31 2026] Strait where four tankers caught fire after hitting mines (6)",
+          "answer": "HORMUZ",
+          "player_guess": "HORMUZ",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}
